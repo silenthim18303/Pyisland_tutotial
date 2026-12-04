@@ -1,0 +1,16 @@
+# 虚拟环境
+.venv/
+venv/
+
+# 构建产物
+site/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

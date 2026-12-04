@@ -1,0 +1,78 @@
+site_name: Pyisland 学习站
+site_description: 面向初学者的 Python 基础教程。按顺序讲清变量、流程控制、函数、模块和面向对象，每节都配可运行的代码。
+site_author: Pyisland 团队
+copyright: Copyright &copy; Pyisland 团队
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到夜间模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到日间模式
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tooltips
+    - toc.follow
+  logo: assets/images/pyisland_creative.webp
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 首页: index.md
+  - Python 入门:
+      - start/index.md
+      - 认识我们的编译器: start/about_Pycharm.md
+      - 安装 Python: start/install.md
+      - 第一个程序: start/first-program.md
+  - 基础语法: basics/index.md
+  - 进阶知识: advanced/index.md
+  - 实战方向: adventure/index.md
+  - 关于我们: about.md
