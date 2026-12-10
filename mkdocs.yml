@@ -65,14 +65,22 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
 
+# 构建后自动给正文图片补 loading="lazy"，logo 和首页主视觉会跳过
+hooks:
+  - hooks/lazy_images.py
+
 nav:
   - 首页: index.md
   - Python 入门:
       - start/index.md
-      - 认识我们的编译器: start/about_Pycharm.md
-      - 安装 Python: start/install.md
-      - 第一个程序: start/first-program.md
-  - 基础语法: basics/index.md
+      - 认识 PyCharm: start/about_Pycharm.md
+      - 你好世界（Hello World!）: start/HelloWorld.md
+      - 让你电脑的Python环境变得更整洁吗？ : start/uvandconda.md
+      - 学会用AI是好的 : start/final.md
+  - 基础语法:
+      - basics/index.md
+      - 变量与数据类型: basics/variables.md
+      - 输入输出与类型转换: basics/io.md
   - 进阶知识: advanced/index.md
   - 实战方向: adventure/index.md
   - 关于我们: about.md

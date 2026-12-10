@@ -1,4 +1,6 @@
-# 学习之前，你需要了解这些
+# 学习之前你需要知道的一些东西
+
+## 比学习更重要的东西
 
 1.保证好**作息**，一个**良好的作息**，是学习的开始。
 
@@ -22,17 +24,13 @@
 
 **图1：Python之父**
 
-![Python之父](../assets/meme/python之父.webp){ width="360" }
+![Python之父](../assets/meme/python之父.webp){ width="480" }
 
 **图2：Java之父**
 
-![Java之父](../assets/meme/java之父.webp){ width="360" } 
+![Java之父](../assets/meme/java之父.webp){ width="480" } 
 
-**看看他们的头顶**
-
-**图3：Java之父中国分父——余胜军（未检测到真人）**
-
-![中国分父](../assets/meme/中国分父.webp){ width="240" }
+**看看他们的头顶，这下知道哪个更简单了吧（其实Python到后面也不简单）**
 
 ## 真以为作者不敢露脸吗？
 [作者照片 →](https://www.baike.com/wikiid/7179088272492052512)
