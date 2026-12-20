@@ -21,7 +21,7 @@ hide:
     <span class="hl-kw">return</span> <span class="hl-str">f"你好，{name}"</span>
 <span class="hl-kw">for</span> name <span class="hl-kw">in</span> [<span class="hl-str">"小明"</span>, <span class="hl-str">"小红"</span>]:
     <span class="hl-fn">print</span>(greet(name))
-<span class="hl-fn">print</span>("欢迎访问Pyisland.com")
+<span class="hl-fn">print</span>("欢迎访问silenthim.com")
 <span class="hl-fn">print</span>("获取Pyisland系列产品的最新消息")
 </code>
 </pre>

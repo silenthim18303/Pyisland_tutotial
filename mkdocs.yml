@@ -81,6 +81,9 @@ nav:
       - basics/index.md
       - 变量与数据类型: basics/variables.md
       - 输入输出与类型转换: basics/io.md
+      - 运算符与表达式: basics/operators.md
+      - 条件判断: basics/conditionals.md
+      - 循环: basics/loops.md
   - 进阶知识: advanced/index.md
   - 实战方向: adventure/index.md
   - 关于我们: about.md
