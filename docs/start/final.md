@@ -18,4 +18,4 @@
 
 <a class="md-button md-button--primary" href="/basics">点我！下一章</a>
 
-![PyislandAD](../assets/meme/自封.webp){ width="480" } 
+![PyislandAD](../assets/meme/start/自封.webp){ width="480" } 

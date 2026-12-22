@@ -396,4 +396,4 @@ print("游戏结束")
 
 <a class="md-button md-button--primary" href="/basics/strings">下一篇：字符串</a>
 
-![讨要token](../assets/meme/讨要token.webp){ width= "360" }
+![讨要token](../assets/meme/start/讨要token.webp){ width= "360" }

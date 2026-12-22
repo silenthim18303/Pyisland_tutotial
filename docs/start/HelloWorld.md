@@ -293,4 +293,4 @@ print("=" * 24)
 
 <a class="md-button md-button--primary" href="/start/uvandconda">让python变得整洁一点！</a>
 
-![PyislandAD](../assets/meme/自封.webp){ width="360" }
+![PyislandAD](../assets/meme/start/自封.webp){ width="360" }

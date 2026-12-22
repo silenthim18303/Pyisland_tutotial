@@ -162,4 +162,4 @@ uv / conda（管理员） → 装出并管理一个 Python 解释器 → 解释�
 
 <a class="md-button md-button--primary" href="/start/final">入门快结束了</a>
 
-![PyislandAD](../assets/meme/自封.webp){ width="360" }
+![PyislandAD](../assets/meme/start/自封.webp){ width="360" }

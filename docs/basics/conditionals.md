@@ -23,14 +23,14 @@ if age >= 18:
 ```python
 age = 15
 if age >= 18:
-    print("你已经成年了")
-print("这句话在 if 外面")
+    print("你已滿18歲，歡迎光臨pyisland站點")
+print("未成年禁止進入此站點")
 ```
 
 输出只有：
 
 ```text
-这句话在 if 外面
+未成年禁止進入此站點
 ```
 
 条件不成立时，`if` 下面缩进的那一块会被**整块跳过**，程序直接跳到和 `if` 对齐的下一行继续跑。注意最后那句 `print` 没有缩进，它不归 `if` 管，所以永远会执行。
@@ -317,4 +317,4 @@ else:
 
 <a class="md-button md-button--primary" href="/basics/loops">下一篇：循环</a>
 
-![讨要token](../assets/meme/讨要token.webp){ width= "360" }
+![讨要token](../assets/meme/start/讨要token.webp){ width= "360" }

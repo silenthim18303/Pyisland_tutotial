@@ -6,13 +6,13 @@
 
 真的是：
 
-![PyislandAD](../assets/meme/CMDpython.webp){ width="560" } 
+![PyislandAD](../assets/meme/start/CMDpython.webp){ width="560" } 
 
 <a class="md-button md-button--primary" href="/start">时间倒流</a>
 
 行吧，其实都差不多，但是我还是推荐你用Pycharm或者Vscode这种主流IDE（**集成开发环境**）。
 
-![pycharm.webp](../assets/meme/pycharm.webp){ width="180" }
+![pycharm.webp](../assets/meme/start/pycharm.webp){ width="180" }
 
 作者这个是社区版，足够了。
 
@@ -54,7 +54,7 @@
 
 所以下次再看到"PyCharm 编译器"，心里默默纠正一下就行。**这种词一旦说顺口，面试的时候是真会被笑的。**
 
-![PyislandAD](../assets/meme/CMD记事本.webp){ width="360" } 
+![PyislandAD](../assets/meme/start/CMD记事本.webp){ width="360" } 
 
 ## 为什么非得是它
 
@@ -91,7 +91,7 @@
 
 通俗易懂的说法：一山容不了二虎，一个环境容不了多个项目，所以我就弄多个环境
 
-![PyislandAD](../assets/meme/关于venv.webp){ width="360" } 
+![PyislandAD](../assets/meme/start/关于venv.webp){ width="360" } 
 
 ## 界面里，你只需要记住三个地方
 
@@ -167,13 +167,13 @@ NameError: name 'pritn' is not defined
 
 直接复制粘贴的读者：
 
-![PyislandAD](../assets/meme/读者红温.webp){ width="360" } 
+![PyislandAD](../assets/meme/start/读者红温.webp){ width="360" } 
 
 什么？你早就发现了？
 
 写了大半天的文档就为了坑你们一把的作者：
 
-![PyislandAD](../assets/meme/作者红温.webp){ width="360" } 
+![PyislandAD](../assets/meme/start/作者红温.webp){ width="360" } 
 
 ## 认真了
 
@@ -215,5 +215,5 @@ NameError: name 'pritn' is not defined
 
 <a class="md-button md-button--primary" href="/start/HelloWorld">下一章：上手</a>
 
-![PyislandAD](../assets/meme/自封.webp){ width="480" } 
+![PyislandAD](../assets/meme/start/自封.webp){ width="480" } 
  

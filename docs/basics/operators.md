@@ -139,6 +139,8 @@ print("18" + 1)       # TypeError: can only concatenate str (not "int") to str
 print("哈" * 2.5)     # TypeError: can't multiply sequence by non-int of type 'float'
 ```
 
+![用print罚抄.webp](../assets/meme/basics/3/%E7%94%A8print%E7%BD%9A%E6%8A%84.webp)
+
 字符串的 `+` 只能拼字符串，`*` 只能乘整数（0 或负数会得到空字符串）。这就是上一篇 `"18" + 1` 报错的老源头。
 
 顺带一句：**同一个符号，在不同类型身上干的活不一样。** `+` 遇到数字是加法，遇到字符串是拼接；`*` 遇到数字是乘法，遇到字符串是重复。Python 会先看你给的是什么类型，再决定怎么干。
@@ -241,6 +243,8 @@ print(age >= 18 and not has_id)   # False，not 先把 has_id 反过来
 
 `and` 和 `or` 的两边**不一定要是比较表达式**，任何值都能扔进去，Python 按"真假"来判。真假规律上一篇 `bool()` 那里讲过，再复习一遍：
 
+![AND的用法.webp](../assets/meme/basics/3/AND%E7%9A%84%E7%94%A8%E6%B3%95.webp){width="480"}
+
 **零、空、`None`、`False` 算假，其余都算真。**
 
 ```python
@@ -265,6 +269,8 @@ print("Kernel" or "游客")     # Kernel
 ```
 
 怎么理解？`and` 从左往右看：第一个是假的，结果已经定了，直接把 `0` 交出去；第一个是真的，还得看第二个，于是把第二个 `5` 交出去。`or` 同理：第一个是真的就够用了，直接交出 `"Kernel"`；第一个是假的，才轮到第二个。
+
+
 
 这个特性有个非常实用的写法——**给输入设默认值**：
 
@@ -438,4 +444,4 @@ print("=" * 24)
 
 <a class="md-button md-button--primary" href="/basics/conditionals">下一篇：条件判断</a>
 
-![讨要token](../assets/meme/讨要token.webp){ width= "360" }
+![讨要token](../assets/meme/start/讨要token.webp){ width= "360" }

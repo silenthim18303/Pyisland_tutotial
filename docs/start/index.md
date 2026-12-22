@@ -18,17 +18,17 @@
 
 5.**不要熬夜！不要熬夜！不要熬夜！**
 
-![二选一](../assets/meme/秃头.webp){ width="360" }
+![二选一](../assets/meme/start/秃头.webp){ width="360" }
 
 ## 开始之前，先给大家看个对比
 
 **图1：Python之父**
 
-![Python之父](../assets/meme/python之父.webp){ width="480" }
+![Python之父](../assets/meme/start/python之父.webp){ width="480" }
 
 **图2：Java之父**
 
-![Java之父](../assets/meme/java之父.webp){ width="480" } 
+![Java之父](../assets/meme/start/java之父.webp){ width="480" } 
 
 **看看他们的头顶，这下知道哪个更简单了吧（其实Python到后面也不简单）**
 
@@ -70,7 +70,7 @@ _我猜你肯定输出的是Hello World！_
 
 <a class="md-button md-button--primary" href="/start/about_Pycharm">完成任务！</a>
 
-![PyislandAD](../assets/meme/Pyisland站点宣传.webp){ width="360" } 
+![PyislandAD](../assets/meme/start/Pyisland站点宣传.webp){ width="360" } 
 
 看什么呢？给Pyisland鼓励一下？
 

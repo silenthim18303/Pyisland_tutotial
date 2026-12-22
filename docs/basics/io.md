@@ -90,6 +90,8 @@ print(age + 1)
 TypeError: can only concatenate str (not "int") to str
 ```
 
+![字符串加数字.webp](../assets/meme/basics/2/%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%8A%A0%E6%95%B0%E5%AD%97.webp){width="480"}
+
 这不就是上一篇那个老朋友吗。同一个报错，同一个原因：`age` 里装的是字符串 `"18"`，而字符串的 `+` 是拼接，不是算数。
 
 **用点外卖打个比方**：备注栏里你只能写字。你写"不要香菜"，店家看得懂；你想表达"加 2 份香菜"，也得写成"加2份香菜"这四个字符，而不是真的递过去两份香菜。`input()` 就是那个备注栏——**它只收文字，不管你心里想的是数字还是别的。**
@@ -144,7 +146,7 @@ print(bool("False"))  # True  ← 再注意
 
 这个坑现在只是看着好笑，等到第 04 篇条件判断，它会变成真刀真枪的 bug。先记在这儿。
 
-<!-- 建议图：一张"我说 False，它说 True"的梗图 -->
+![字符串false.webp](../assets/meme/basics/2/%E5%AD%97%E7%AC%A6%E4%B8%B2false.webp)
 
 ## 固定搭配：int(input("年龄："))
 
@@ -281,4 +283,4 @@ print("完成")
 
 <a class="md-button md-button--primary" href="/basics/operators">下一篇：运算符与表达式</a>
 
-![讨要token](../assets/meme/讨要token.webp){ width= "360" }
+![讨要token](../assets/meme/start/讨要token.webp){ width= "360" }
